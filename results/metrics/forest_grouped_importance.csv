@@ -1,0 +1,4 @@
+"feature_group","repetitions","mean_mae_increase","sd_mae_increase"
+"Day of week",30,387621.195085153,32516.1874854295
+"Historical ridership",30,181618.246991192,14367.0482706618
+"Time of year",30,27369.0786352489,5126.02699787432
